@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deal-scorer"
+version = "0.1.0"
+description = "Use price history to tell meaningful deals from routine or inflated markdowns"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = []
+
+[project.scripts]
+deal-scorer = "deal_scorer.cli:main"
+
+[tool.setuptools]
+packages = ["deal_scorer"]
